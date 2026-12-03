@@ -37,7 +37,7 @@ export const business = {
   currencySymbol: "৳",
 
   // Added once to every order (not per item).
-  deliveryCharge: 100,
+  //deliveryCharge: 100,
   location: "Dhaka, Bangladesh",
   businessHours: "Saturday – Friday, 10 AM – 10 PM",
 
