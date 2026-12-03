@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+      You do not need to edit this file.
+      Every {{VALUE}} below is filled in automatically from src/data/business.js
+      when the website is built.
+    -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}" />
+    <meta name="theme-color" content="#f8f3e9" />
+    <link rel="icon" type="image/png" href="{{FAVICON}}" />
+    <link rel="apple-touch-icon" href="{{FAVICON}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{NAME}}" />
+    <meta property="og:title" content="{{TITLE}}" />
+    <meta property="og:description" content="{{DESCRIPTION}}" />
+    <meta property="og:image" content="{{SHARE_IMAGE}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {{SITE_URL_TAGS}}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@500&family=Playfair+Display:wght@500;600&display=swap"
+    />
+    {{STYLES}}
+    <script type="application/ld+json">{{STRUCTURED_DATA}}</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: sans-serif">
+        {{NAME}} needs JavaScript to show the shop. Please turn on JavaScript in your browser.
+      </p>
+    </noscript>
+    {{SCRIPTS}}
+  </body>
+</html>

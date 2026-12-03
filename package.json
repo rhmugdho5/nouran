@@ -1,0 +1,23 @@
+{
+  "name": "nouran",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NOURAN canvas art shop. Content lives in src/data/.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
