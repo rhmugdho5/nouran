@@ -25,13 +25,13 @@ export const business = {
 
   // WhatsApp number that receives orders.
   // Country code + number, digits only. Example: "8801712345678"
-  whatsapp: "8801XXXXXXXXX",
-  email: "hello@example.com",
-  phone: "+880 1XXX-XXXXXX",
+  whatsapp: "8801916788917",
+  email: "nouranilluminated@gmail.com",
+  phone: "+880 1916-788917",
 
   // Full links to your pages. Leave as "" to hide one.
-  facebook: "https://facebook.com/yourpage",
-  instagram: "https://instagram.com/yourpage",
+  facebook: "https://www.facebook.com/nouranilluminated",
+  //instagram: "https://instagram.com/yourpage",
 
   currency: "BDT",
   currencySymbol: "৳",
@@ -39,7 +39,7 @@ export const business = {
   // Added once to every order (not per item).
   deliveryCharge: 100,
   location: "Dhaka, Bangladesh",
-  businessHours: "Saturday – Thursday, 10 AM – 10 PM",
+  businessHours: "Saturday – Friday, 10 AM – 10 PM",
 
   // Your live website address. Change this only if you rename the
   // GitHub repository or buy your own domain.
