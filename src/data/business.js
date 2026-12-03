@@ -31,13 +31,13 @@ export const business = {
 
   // Full links to your pages. Leave as "" to hide one.
   facebook: "https://www.facebook.com/nouranilluminated",
-  //instagram: "https://instagram.com/yourpage",
+  instagram: "",
 
   currency: "BDT",
   currencySymbol: "৳",
 
   // Added once to every order (not per item).
-  //deliveryCharge: 100,
+  deliveryCharge: 100,
   location: "Dhaka, Bangladesh",
   businessHours: "Saturday – Friday, 10 AM – 10 PM",
 
